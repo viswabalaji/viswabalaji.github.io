@@ -53,7 +53,7 @@ The problem with copying is that you only see the teacher's path. The blackboard
 
 Good teachers counter this with variations like mismatched bottoms, mixed numbers, and word problems. But reading a hundred worked solutions is still just reading, and at some point you have to pick up the pencil yourself.
 
-## 3. Homework, Answer Keys, and Exams: Learning from Your Own Attempts
+## 3. Homeworks, Answer Keys, and Exams: Learning from Your Own Attempts
 
 Homework means attempting problems yourself and checking the answer key. That's reinforcement learning (RL): the model tries, gets a reward, and leans toward whatever earned it. When a program can check the reward, by matching an answer key or running tests, it's called reinforcement learning with verifiable rewards (RLVR). Most recent gains in reasoning came from RLVR on maths and code.
 
@@ -86,6 +86,10 @@ The grid below turns that analogy into two questions: whose work gets checked, a
 ![A two-by-two grid. Columns are someone else's work (off-policy) and your own work (on-policy). Rows are every step checked (dense feedback) and one grade at the end (sparse feedback). The blackboard and guidebook, meaning SFT and distillation, give dense feedback on someone else's work. Tuition, meaning on-policy distillation, gives dense feedback on your own work and is marked best of both. Homework and exams, meaning reinforcement learning such as RLVR with GRPO, give sparse feedback on your own work. Someone else's graded paper combines both weaknesses.](/images/technical/how-models-learn-like-students/whose-work-feedback.png)
 
 OPD is also much cheaper. In the Qwen3 results highlighted by Thinking Machines, a student scored 55% on the 2024 American Invitational Mathematics Examination (AIME) after copying from a teacher. RL raised that to 67.6% using 17,920 hours on graphics processing units (GPUs), the chips models train on. Starting from the same student, OPD reached 74.4% using about a tenth of the GPU hours.
+
+In real life, cost shapes school even more. Real-world constraints mean schools pack many students into a few classrooms, so each student gets only a little of the teacher's attention. That's where tuition shines, but its quality and personal attention vary a lot, and good tuition can be expensive. Every family ends up solving an optimization problem: which school and which tuition suit this student's learning ability, at a price the family can afford.
+
+AI labs with large GPU budgets can give every student a private tutor, which makes this a fun training ground. As more companies want to post-train their own models at scale, though, I think it's worth looking at how the education system batches students and still sends out millions of graduates every year :)
 
 Composer 2.5 does something I really like, which is basically a tutor dropping a hint. Wherever the model could have done better, they insert a short hint at that point, and the model holding the hint teaches the model without it. It's the tutor who leans over and says "look at the bottom numbers again" instead of solving the problem for you.
 
